@@ -95,13 +95,46 @@ Explores C2 communication architecture and endpoint behavior for educational sec
 
 **Usage:** Intended exclusively for controlled security labs and explicitly authorized security assessments.
 
-### 2. [PROJECT NAME]
 
-**Technologies:** C# / ASP.NET Core / SQL Server
+### 2. 🏆 WinCup — Real-Time World Cup Social Game
 
-A brief description of the project, its main features, and the technical decisions behind its implementation.
+**Technologies:** Next.js 16, TypeScript, React, Tailwind CSS, Supabase, PostgreSQL, Vercel, Playwright
 
-[View Repository](REPOSITORY_URL)
+WinCup is a social tournament prediction game designed for groups of friends (4–8 players) during the FIFA World Cup or other knockout competitions.
+
+The application allows a host to create a game room, select participating countries, and invite friends to join. A cryptographically secure random draw assigns each participant a country. As tournament results are updated, players compete to see whose assigned country survives the longest.
+
+The project explores the development of a modern, cloud-hosted application with real-time capabilities, secure database access, authentication, and automated tournament-result processing.
+
+**Key Engineering Features:**
+
+- **Full-Stack Architecture:** Built with Next.js App Router, TypeScript, React Server Components, and server-side application logic.
+- **Database Design:** Designed a PostgreSQL-backed data model using Supabase, including database migrations, constraints, indexes, and seeded country records.
+- **Authentication:** Integrated Supabase Auth with anonymous authentication and optional email magic-link authentication.
+- **Real-Time Communication:** Uses Supabase Realtime to support live updates across participants in a game room.
+- **Secure Random Assignment:** Designed a cryptographically secure country-assignment mechanism for the tournament draw.
+- **Access Control:** Implements Row-Level Security (RLS) and server-side write operations to protect game data and sensitive database fields.
+- **External API Integration:** Uses the football-data.org REST API as the source for tournament match results.
+- **Scheduled Processing:** Integrates Vercel Cron for scheduled football-data ingestion.
+- **Automated Testing:** Includes Jest, React Testing Library, SQL schema assertions, and Playwright end-to-end testing.
+- **Cloud Deployment:** Designed for deployment on Vercel with Supabase-managed backend infrastructure.
+
+**Architecture & Technologies:**
+
+- Frontend & Application Framework: Next.js 16, TypeScript, React
+- Styling: Tailwind CSS 4
+- Database: Supabase PostgreSQL
+- Authentication: Supabase Auth
+- Real-Time Infrastructure: Supabase Realtime
+- External Data: football-data.org REST API
+- Scheduled Jobs: Vercel Cron
+- Hosting: Vercel
+- Testing: Jest, React Testing Library, Playwright
+
+**Repository:** [View Source Code](https://github.com/Matesfu/winCup)
+
+**Purpose:** An educational and entertainment-focused software engineering project. It does not handle, hold, or process payments.
+
 
 ### 3. [PROJECT NAME]
 
