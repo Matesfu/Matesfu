@@ -66,13 +66,34 @@ My primary areas of interest include backend engineering, cloud infrastructure, 
 
 Here are some of the projects that demonstrate my engineering experience and technical interests.
 
-### 1. [PROJECT NAME]
 
-**Technologies:** Go / .NET / PostgreSQL / Docker
+### 1. 🔐 Simple C2 Server and Agent — Security Research Lab
 
-A brief description of the problem this project solves, its architecture, and the engineering challenges addressed.
+**Technologies:** Go, Python, HTTP, Concurrent Programming
 
-[View Repository](REPOSITORY_URL)
+An educational Command-and-Control (C2) architecture demonstrating communication between a Python-based server and Go-based agents in controlled security testing environments.
+
+The project explores the fundamental components of a polling-based C2 communication model, including agent registration, session identification, server-side state management, command queuing, and execution-result reporting.
+
+**Key Engineering Concepts:**
+- **Cross-language communication:** Implemented a communication workflow between a Python server and Go agents using HTTP.
+- **Agent Registration:** Designed a registration mechanism that identifies agents using hostname information and server-issued session identifiers.
+- **Session Management:** Implemented in-memory agent tracking with hostname, status, session information, and last-seen timestamps.
+- **Command Queuing:** Developed server-side mechanisms for assigning pending commands to individual agents or all registered agents.
+- **Concurrent Server Processing:** Used a threaded Python HTTP server to handle requests from multiple agents.
+- **Polling-Based Communication:** Implemented periodic HTTP communication for exchanging commands and execution results.
+
+**Architecture:**
+- Python server: Handles agent registration, session validation, agent tracking, and command management.
+- Go agent: Communicates with the server, retrieves assigned commands, and reports execution results.
+- HTTP protocol: Provides the communication mechanism between the server and agents.
+
+**Security Focus:**  
+Explores C2 communication architecture and endpoint behavior for educational security research and authorized testing in isolated environments.
+
+**Repository:** [View Source Code](https://github.com/Matesfu/c2-server-client)
+
+**Usage:** Intended exclusively for controlled security labs and explicitly authorized security assessments.
 
 ### 2. [PROJECT NAME]
 
