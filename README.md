@@ -137,7 +137,7 @@ The project explores the development of a modern, cloud-hosted application with 
 
 
 
-### 3. [NF Flowmeter — Network Flow Feature Extractor](https://github.com/Matesfu/nf-flowmeter)
+### 3. NF Flowmeter — Network Flow Feature Extractor
 
 A Zeek-based network traffic analysis tool that extracts **53 NF-v3 NetFlow v9 features** from PCAP files or live network traffic, producing structured JSON output compatible with machine-learning models trained on the NF-CSE-CIC-IDS2018-v3 dataset.
 
@@ -150,7 +150,7 @@ A Zeek-based network traffic analysis tool that extracts **53 NF-v3 NetFlow v9 f
 - Supports offline PCAP analysis and live network capture on native Linux.
 
 **Technologies:** Zeek, Zeek Scripting, Python, Network Traffic Analysis, NetFlow v9, JSON, Machine Learning, Intrusion Detection Systems (IDS).
-
+**Repository:** [View Source Code](https://github.com/Matesfu/nf-flowmeter)
 
 ---
 
