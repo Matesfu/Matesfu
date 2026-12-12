@@ -136,13 +136,21 @@ The project explores the development of a modern, cloud-hosted application with 
 **Purpose:** An educational and entertainment-focused software engineering project. It does not handle, hold, or process payments.
 
 
-### 3. [PROJECT NAME]
 
-**Technologies:** Go / Kubernetes / Docker
+### 3. [NF Flowmeter — Network Flow Feature Extractor](https://github.com/Matesfu/nf-flowmeter)
 
-A brief description highlighting the backend architecture, security considerations, or infrastructure automation.
+A Zeek-based network traffic analysis tool that extracts **53 NF-v3 NetFlow v9 features** from PCAP files or live network traffic, producing structured JSON output compatible with machine-learning models trained on the NF-CSE-CIC-IDS2018-v3 dataset.
 
-[View Repository](REPOSITORY_URL)
+**Key Features:**
+- Extracts 53 network flow features, including IP addresses, ports, packet and byte counts, flow duration, throughput, TCP flags, retransmissions, and inter-arrival-time statistics.
+- Captures application-layer information from protocols such as DNS, HTTP, FTP, and ICMP.
+- Uses Zeek's packet and connection events to track network flows and calculate their features.
+- Implements memory-efficient inter-arrival-time calculations using Welford's online algorithm.
+- Exports structured JSON records and includes a Python utility to merge extracted features with connection logs and export dataset-compatible CSV files.
+- Supports offline PCAP analysis and live network capture on native Linux.
+
+**Technologies:** Zeek, Zeek Scripting, Python, Network Traffic Analysis, NetFlow v9, JSON, Machine Learning, Intrusion Detection Systems (IDS).
+
 
 ---
 
@@ -156,11 +164,21 @@ A brief description highlighting the backend architecture, security consideratio
 
 ---
 
+
 ## 🤝 Let's Connect
 
-- LinkedIn: [[YOUR LINKEDIN URL](https://www.linkedin.com/in/tesfahun-kassahun/)]
-- Email: [tesfu27kassahun@gmail.com]
-- GitHub: [[YOUR GITHUB PROFILE URL](https://github.com/Matesfu/Matesfu)]
+<p align="left">
+  <a href="https://www.linkedin.com/in/tesfahun-kassahun/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:tesfu27kassahun@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://github.com/Matesfu" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Visit_Profile-black?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
+
 
 I'm always interested in connecting with engineers, collaborating on meaningful projects, and exploring challenging software engineering opportunities.
 
